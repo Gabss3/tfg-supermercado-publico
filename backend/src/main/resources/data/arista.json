@@ -1,0 +1,52 @@
+[
+    {
+        "id": 1,
+        "nodo_origen_id": 1,
+        "nodo_destino_id": 2
+    },
+    {
+        "id": 2,
+        "nodo_origen_id": 2,
+        "nodo_destino_id": 3
+    },
+    {
+        "id": 3,
+        "nodo_origen_id": 3,
+        "nodo_destino_id": 4
+    },
+    {
+        "id": 4,
+        "nodo_origen_id": 4,
+        "nodo_destino_id": 5
+    },
+    {
+        "id": 5,
+        "nodo_origen_id": 5,
+        "nodo_destino_id": 6
+    },
+    {
+        "id": 6,
+        "nodo_origen_id": 6,
+        "nodo_destino_id": 7
+    },
+    {
+        "id": 7,
+        "nodo_origen_id": 7,
+        "nodo_destino_id": 8
+    },
+    {
+        "id": 8,
+        "nodo_origen_id": 1,
+        "nodo_destino_id": 8
+    },
+    {
+        "id": 9,
+        "nodo_origen_id": 9,
+        "nodo_destino_id": 4
+    },
+    {
+        "id": 10,
+        "nodo_origen_id": 9,
+        "nodo_destino_id": 5
+    }
+]

@@ -1,0 +1,52 @@
+[
+    {
+        "id": 1,
+        "nombre": "Leche",
+        "nodo_id": 2
+    },
+    {
+        "id": 2,
+        "nombre": "Pan",
+        "nodo_id": 3
+    },
+    {
+        "id": 3,
+        "nombre": "Huevos",
+        "nodo_id": 6
+    },
+    {
+        "id": 4,
+        "nombre": "Mantequilla",
+        "nodo_id": 7
+    },
+    {
+        "id": 5,
+        "nombre": "Queso",
+        "nodo_id": 6
+    },
+    {
+        "id": 6,
+        "nombre": "Yogur",
+        "nodo_id": 3
+    },
+    {
+        "id": 7,
+        "nombre": "Cereal",
+        "nodo_id": 2
+    },
+    {
+        "id": 8,
+        "nombre": "Fruta",
+        "nodo_id": 7
+    },
+    {
+        "id": 9,
+        "nombre": "Verdura",
+        "nodo_id": 6
+    },
+    {
+        "id": 10,
+        "nombre": "Carne",
+        "nodo_id": 3
+    }
+]
